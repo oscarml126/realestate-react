@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* Componentes reutilizables */
+@layer components {
+  .card { @apply bg-white rounded-2xl border border-slate-200 shadow-sm; }
+  .card-hover { @apply transition hover:shadow-lg hover:border-blue-300; }
+
+  .toolbar { @apply w-full flex flex-wrap items-center gap-3 p-3 md:p-4 card; }
+  .toolbar-input { @apply flex-1 min-w-[200px] bg-slate-50 rounded-xl px-4 py-2.5 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500; }
+  .toolbar-chip { @apply bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm text-slate-700 shadow-sm hover:border-slate-300; }
+
+  .btn { @apply rounded-xl px-4 py-2 font-semibold border border-slate-200 bg-white hover:bg-slate-50; }
+  .btn-primary { @apply bg-indigo-600 text-white rounded-xl px-4 py-2 font-semibold shadow hover:bg-indigo-700; }
+
+  .form-shell { @apply max-w-3xl mx-auto; }
+  .form-header { @apply rounded-t-2xl bg-[#2b4a6a] text-white px-6 py-5; }
+  .form-body { @apply card rounded-t-none p-6 space-y-6; }
+  .label { @apply text-sm font-medium text-slate-700; }
+  .input { @apply bg-white border border-slate-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-blue-500; }
+}
+@import "tailwindcss";
+
+/* Componentes reutilizables */
+@layer components {
+  .card { @apply bg-white rounded-2xl border border-slate-200 shadow-sm; }
+  .card-hover { @apply transition hover:shadow-lg hover:border-blue-300; }
+
+  .toolbar { @apply w-full flex flex-wrap items-center gap-3 p-3 md:p-4 card; }
+  .toolbar-input { @apply flex-1 min-w-[200px] bg-slate-50 rounded-xl px-4 py-2.5 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500; }
+  .toolbar-chip { @apply bg-white border border-slate-200 rounded-xl px-3 py-2 text-sm text-slate-700 shadow-sm hover:border-slate-300; }
+
+  .btn { @apply rounded-xl px-4 py-2 font-semibold border border-slate-200 bg-white hover:bg-slate-50; }
+  .btn-primary { @apply bg-indigo-600 text-white rounded-xl px-4 py-2 font-semibold shadow hover:bg-indigo-700; }
+
+  .form-shell { @apply max-w-3xl mx-auto; }
+  .form-header { @apply rounded-t-2xl bg-[#2b4a6a] text-white px-6 py-5; }
+  .form-body { @apply card rounded-t-none p-6 space-y-6; }
+  .label { @apply text-sm font-medium text-slate-700; }
+  .input { @apply bg-white border border-slate-300 rounded-xl px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-blue-500; }
+}
